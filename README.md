@@ -37,16 +37,15 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 
 # 2. Gemini API anahtarını ekle
-# .env dosyasındaki GEMINI_API_KEYS alanına Google AI Studio anahtarınızı yazın
+.env dosyasındaki GEMINI_API_KEYS alanına Google AI Studio anahtarınızı yazın
 
 # 3. Uçtan uca testleri ve algoritma karşılaştırma tablosunu çalıştır
 .venv/bin/python -m unittest discover -s tests -p "test_*.py" -v
 .venv/bin/python benchmarks.py
 
 # 4A. Yarı-Otomatik Terminal Moduyla Oyna (Önerilen Pratik Mod)
-# Oyunu ekranın sol yarısına alın, sağda terminali ve runs/latest/live_view.html dosyasını açın:
-.venv/bin/python cli.py 
+Oyunu ekranın sol yarısına alın, sağda terminali ve runs/latest/live_view.html dosyasını açın: .venv/bin/python cli.py 
 
 # 4B. Veya Streamlit Görsel Kokpitini Başlat
 .venv/bin/streamlit run app.py
-```
+
